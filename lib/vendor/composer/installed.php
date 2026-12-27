@@ -3,7 +3,7 @@
         'name' => 'sim/signal',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '2bf247a01998998a9e08d8aeb90583b67b3e847f',
+        'reference' => '4144ad7c06491f633b04fad4eb0b808c18f72d1f',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -120,7 +120,7 @@
         'sim/signal' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '2bf247a01998998a9e08d8aeb90583b67b3e847f',
+            'reference' => '4144ad7c06491f633b04fad4eb0b808c18f72d1f',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
