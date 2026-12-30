@@ -4,6 +4,7 @@
 ### Added
 
 ### Changed
+- author uri
 
 ### Fixed
 
