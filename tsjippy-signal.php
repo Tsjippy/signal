@@ -7,7 +7,7 @@ namespace TSJIPPY\SIGNAL;
  * Description:          This plugin adds the possibility to send Signal messages to users or groups.
  * Version:              11.1.8
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
+ * AuthorURI:            harmsenopmissie.nl
  * Requires at least:    7.2
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/signal
